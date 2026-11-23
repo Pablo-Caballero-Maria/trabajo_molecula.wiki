@@ -25,8 +25,8 @@ repiten la búsqueda de Optuna.
 ## Tests
 
 ```bash
-uv run pytest                 # 74 tests; los de integración se saltan si no hay MongoDB
-uv run pytest -m "not mongo"  # los 48 unitarios (unos 3 s)
+uv run pytest                 # 77 tests; los de integración se saltan si no hay MongoDB
+uv run pytest -m "not mongo"  # los 51 unitarios (unos 3 s)
 uv run pytest --cov           # con cobertura de ramas
 ```
 
@@ -41,7 +41,7 @@ flowchart LR
 
 | Tipo | Tests | Qué comprueban |
 | --- | ---: | --- |
-| Unitarios | 48 | métricas, modelos, espacios de Optuna, CV, ruidos, distancia de Jaccard, detectores de outliers, Tanimoto, variables de similitud, filtros, *rankings*, enjambre de SHAP y las figuras reconstruidas desde los JSON |
+| Unitarios | 51 | métricas, modelos, espacios de Optuna, CV, ruidos, distancia de Jaccard, detectores de outliers, Tanimoto, variables de similitud, filtros, *rankings*, enjambre de SHAP, las figuras reconstruidas desde los JSON y el esquema tipado de las colecciones |
 | Integración (`mongo`) | 26 | esquemas y rechazo de documentos inválidos, Q1-Q11, reproducción de las salidas entregadas, agregación = búsqueda exhaustiva |
 
 Para hacerlos posibles, `fase1_emp_dept.py`, `screening_ampliado.py` y `figuras_screening.py` se organizaron en
@@ -58,4 +58,13 @@ Dependabot vigila las dependencias de uv y de las Actions.
 ## Versiones
 
 [Versionado semántico](https://semver.org/lang/es/) y [registro de cambios](https://github.com/Pablo-Caballero-Maria/trabajo_molecula/blob/main/CHANGELOG.md): la 1.0.0 es la versión
-entregada y la 1.1.0 añade los tests y la integración continua.
+entregada, la 1.1.0 añade los tests y la integración continua, y la 1.2.0 las consultas tipadas.
+
+## Consultas tipadas
+
+Cada colección se usa como un `Collection[...]` de PyMongo con el `TypedDict` de su documento
+([`src/documentos.py`](https://github.com/Pablo-Caballero-Maria/trabajo_molecula/blob/main/src/documentos.py)):
+`Dept` y `Emp`, con los mismos campos obligatorios y opcionales que sus validadores `$jsonSchema` (un test lo
+comprueba), y `Molecula` (su campo `class` obliga a la sintaxis funcional de `TypedDict`) y `FrecuenciaBit`, los del
+volcado. `ty` comprueba así lo que se carga y lo que se lee de cada consulta; las consultas y las salidas entregadas no
+cambian.

@@ -2,7 +2,7 @@
   <a href="https://github.com/Pablo-Caballero-Maria/trabajo_molecula/actions/workflows/ci.yml"><img src="https://github.com/Pablo-Caballero-Maria/trabajo_molecula/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/Pablo-Caballero-Maria/trabajo_molecula/releases"><img src="https://img.shields.io/github/v/release/Pablo-Caballero-Maria/trabajo_molecula?label=versi%C3%B3n" alt="Versión"></a>
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white" alt="Python 3.14">
-  <img src="https://img.shields.io/badge/pytest-74_tests-0A9EDC?logo=pytest&logoColor=white" alt="74 tests">
+  <img src="https://img.shields.io/badge/pytest-77_tests-0A9EDC?logo=pytest&logoColor=white" alt="77 tests">
 </p>
 
 Bienvenido a la wiki de las **Prácticas ADP (Apartado I)** 🧪 del Máster en Inteligencia Computacional e IoT de la

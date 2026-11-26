@@ -44,4 +44,4 @@ flowchart TB
 | Cribado con T = 0,8 en CDS29 | evalúa el **5,8 %** de la colección, con el mismo resultado que la búsqueda exhaustiva |
 | Reproducibilidad | los tests de integración reproducen las salidas entregadas a partir de `instrucciones/dump.tar` |
 
-Resumen en inglés en mi [portfolio](https://pablo-portfolio-woad.vercel.app/projects/molecular-activity).
+Resumen en inglés en mi [portfolio](https://pablo-caballero.vercel.app/projects/molecular-activity).

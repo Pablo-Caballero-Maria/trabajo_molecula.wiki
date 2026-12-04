@@ -50,7 +50,9 @@ funciones con un `main()` (versión 1.1.0) **sin cambiar lo que imprimen**: la f
 
 ## Integración continua
 
-[`ci.yml`](https://github.com/Pablo-Caballero-Maria/trabajo_molecula/blob/main/.github/workflows/ci.yml) ejecuta en cada *push* y *pull request* Ruff (lint y formato), ty y los
+[`ci.yml`](https://github.com/Pablo-Caballero-Maria/trabajo_molecula/blob/main/.github/workflows/ci.yml) ejecuta en cada *push* y *pull request* Ruff (lint y formato, con todas las firmas anotadas), ty 1.1 (con el perfil
+común a los proyectos con Python: reglas de serie más `missing-type-argument`, `possibly-missing-*`,
+`possibly-unresolved-reference` y `disjoint-cast`, avisos como errores) y los
 tests con cobertura contra un **servicio `mongo:8`**, deja un resumen de la cobertura en la página de la ejecución y
 publica la insignia del README; [`codeql.yml`](https://github.com/Pablo-Caballero-Maria/trabajo_molecula/blob/main/.github/workflows/codeql.yml) analiza el código y los *workflows*;
 Dependabot vigila las dependencias de uv y de las Actions.
